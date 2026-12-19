@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#087f80" />
+  <meta name="description" content="JEET FMCG shopping and delivery — Shop Smatter, Less Stress." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>JEET — Shop Smatter, Less Stress</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-word">JEE<span class="truck-t">T<span class="truck">▰</span></span></span><small>SHOP SMARTTER, LESS STRESS</small></a>
+    <div class="header-actions"><span id="userLabel" class="user-label">Guest</span><button id="authOpen" class="button button-light">Login / Register</button></div>
+  </header>
+  <main>
+    <section id="home" class="hero"><div><p class="eyebrow">FMCG SHOPPING & DELIVERY</p><h1>Everyday essentials.<br><em>Less stress.</em></h1><p>Shop your everyday essentials from JEET. Free delivery within Kano and Jigawa States.</p><div class="hero-actions"><a class="button" href="#shop">Explore products</a><span class="delivery-note">Free delivery · Kano & Jigawa</span></div></div><div class="hero-mark"><div class="hero-jeet">JEE<span>T</span><b>▰</b></div><div class="road"></div><p>SHOP SMARTTER, LESS STRESS</p></div></section>
+    <section class="section-head" id="shop"><div><p class="eyebrow">THE JEET STORE</p><h2>Shop products</h2></div><span class="muted">Catalogue will be added by the administrator.</span></section>
+    <section id="productGrid" class="empty-state"><div class="empty-icon">▦</div><h3>Our shelves are getting ready</h3><p>Products and prices will appear here once the JEET administrator uploads the catalogue.</p></section>
+    <section class="features"><article><span>01</span><h3>Easy ordering</h3><p>Add products to your cart and submit your order in a few steps.</p></article><article><span>02</span><h3>Free delivery</h3><p>Delivery is available in Kano State and Jigawa State at no delivery charge.</p></article><article><span>03</span><h3>Order history</h3><p>Keep track of submitted, confirmed and completed orders.</p></article></section>
+    <section id="account" class="account-panel hidden"><div class="section-head"><div><p class="eyebrow">YOUR ACCOUNT</p><h2>Customer dashboard</h2></div><button id="logout" class="button button-outline">Sign out</button></div><div class="stats"><div><small>Total orders</small><strong id="orderCount">0</strong></div><div><small>Completed</small><strong id="completedCount">0</strong></div><div><small>Order history</small><strong>Available after ordering</strong></div></div><h3>Recent orders</h3><div id="ordersList" class="empty-mini">No orders yet.</div></section>
+    <section id="admin" class="account-panel hidden"><div class="section-head"><div><p class="eyebrow">PRIVATE AREA</p><h2>JEET administrator</h2></div><span class="pill">Admin access</span></div><div class="admin-grid"><div class="admin-card"><h3>Product catalogue</h3><p>Add products, prices, photos and stock in the connected admin release.</p></div><div class="admin-card"><h3>Orders & receipts</h3><p>Review orders, update statuses and issue branded receipts.</p></div><div class="admin-card"><h3>Sales & customers</h3><p>View customer accounts and sales reports.</p></div></div><p class="notice">Administrator tools will become active after secure backend configuration.</p></section>
+  </main>
+  <footer><strong>JEET</strong><span>Shop Smatter, Less Stress.</span><small>Free delivery in Kano & Jigawa States</small></footer>
+  <dialog id="authDialog"><form method="dialog" class="dialog-close"><button class="close">×</button></form><p class="eyebrow">WELCOME TO JEET</p><h2>Sign in with your phone</h2><p class="muted">We will send a one-time verification code (OTP) to your phone.</p><label for="phone">Phone number</label><div class="phone-row"><span>+234</span><input id="phone" type="tel" inputmode="numeric" placeholder="8012345678" maxlength="11" /></div><div id="recaptcha-container"></div><button id="sendOtp" class="button full">Send verification code</button><div id="otpArea" class="hidden"><label for="otp">Verification code</label><input id="otp" inputmode="numeric" maxlength="6" placeholder="6-digit code"/><button id="verifyOtp" class="button full">Verify & continue</button></div><p id="authMessage" class="message" role="status"></p><small class="fine-print">Phone verification requires JEET's Firebase project configuration and approved SMS authentication settings.</small></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
