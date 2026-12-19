@@ -59,7 +59,7 @@ function getPhoneNumber() {
 }
 
 authOpen.addEventListener("click", () => {
-  authDialog.showModal();
+  if (!authDialog.open) authDialog.showModal();
 });
 
 function getRecaptcha() {
